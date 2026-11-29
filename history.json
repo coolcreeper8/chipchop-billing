@@ -837,11 +837,11 @@
         ]
       },
       "gcp": {
-        "total": 0.18,
+        "total": 0.19,
         "services": [
           {
             "name": "Cloud DNS",
-            "amount": 0.18
+            "amount": 0.19
           }
         ]
       },
@@ -857,10 +857,6 @@
             "amount": 148.44
           }
         ]
-      },
-      "azure": {
-        "total": 0.0,
-        "services": []
       }
     }
   ]
