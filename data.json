@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T01:06:32.433923Z",
+  "generated_at": "2026-12-02T01:16:11.352963Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -7,16 +7,45 @@
     "anthropic": 1000.0,
     "openai": 1000.0,
     "azure": 1000.0,
-    "total": 6000.0
+    "total": 7000.0
   },
   "aws": {
-    "total": 3637.93,
-    "services": [],
-    "daily": [
+    "total": 23.27,
+    "services": [
       {
-        "date": "2026-11-18",
-        "amount": 0.0
+        "name": "Amazon Elastic Compute Cloud",
+        "amount": 7.95
       },
+      {
+        "name": "Amazon Virtual Private Cloud",
+        "amount": 2.32
+      },
+      {
+        "name": "Amazon Route 53",
+        "amount": 1.5
+      },
+      {
+        "name": "Elastic Load Balancing",
+        "amount": 0.95
+      },
+      {
+        "name": "Amazon Elastic Container Service",
+        "amount": 0.71
+      },
+      {
+        "name": "AWS WAF",
+        "amount": 0.51
+      },
+      {
+        "name": "Amazon Relational Database Service",
+        "amount": 0.33
+      },
+      {
+        "name": "Amazon Simple Storage Service",
+        "amount": 0.3
+      }
+    ],
+    "daily": [
       {
         "date": "2026-11-19",
         "amount": 0.0
@@ -67,18 +96,23 @@
       },
       {
         "date": "2026-12-01",
+        "amount": 15.29
+      },
+      {
+        "date": "2026-12-02",
         "amount": 0.0
       }
     ]
   },
   "gcp": {
     "total": 0.0,
-    "services": [],
-    "daily": [
+    "services": [
       {
-        "date": "2026-11-18",
-        "amount": 0.01
-      },
+        "name": "Cloud DNS",
+        "amount": 0.0
+      }
+    ],
+    "daily": [
       {
         "date": "2026-11-19",
         "amount": 0.01
@@ -126,19 +160,18 @@
       {
         "date": "2026-11-30",
         "amount": 0.01
+      },
+      {
+        "date": "2026-12-01",
+        "amount": 0.0
       }
     ]
   },
-  "anthropic": null,
-  "openai": {
+  "anthropic": {
     "total": 0,
     "services": [],
     "users": [],
     "daily": [
-      {
-        "date": "2026-11-18",
-        "amount": 0.0
-      },
       {
         "date": "2026-11-19",
         "amount": 0.0
@@ -189,6 +222,73 @@
       },
       {
         "date": "2026-12-01",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-02",
+        "amount": 0.0
+      }
+    ]
+  },
+  "openai": {
+    "total": 0,
+    "services": [],
+    "users": [],
+    "daily": [
+      {
+        "date": "2026-11-19",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-20",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-21",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-22",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-23",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-24",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-25",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-26",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-27",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-28",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-29",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-02",
         "amount": 0.0
       }
     ]

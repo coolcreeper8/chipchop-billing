@@ -866,11 +866,53 @@
     {
       "month": "2026-12",
       "aws": {
-        "total": 3637.93,
-        "services": []
+        "total": 23.27,
+        "services": [
+          {
+            "name": "Amazon Elastic Compute Cloud",
+            "amount": 7.95
+          },
+          {
+            "name": "Amazon Virtual Private Cloud",
+            "amount": 2.32
+          },
+          {
+            "name": "Amazon Route 53",
+            "amount": 1.5
+          },
+          {
+            "name": "Elastic Load Balancing",
+            "amount": 0.95
+          },
+          {
+            "name": "Amazon Elastic Container Service",
+            "amount": 0.71
+          },
+          {
+            "name": "AWS WAF",
+            "amount": 0.51
+          },
+          {
+            "name": "Amazon Relational Database Service",
+            "amount": 0.33
+          },
+          {
+            "name": "Amazon Simple Storage Service",
+            "amount": 0.3
+          }
+        ]
       },
       "gcp": {
         "total": 0.0,
+        "services": [
+          {
+            "name": "Cloud DNS",
+            "amount": 0.0
+          }
+        ]
+      },
+      "anthropic": {
+        "total": 0,
         "services": []
       },
       "openai": {
