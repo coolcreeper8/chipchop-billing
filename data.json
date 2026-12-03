@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:16:11.352963Z",
+  "generated_at": "2026-12-03T06:16:42.993333Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -10,46 +10,42 @@
     "total": 7000.0
   },
   "aws": {
-    "total": 23.27,
+    "total": 58.19,
     "services": [
       {
         "name": "Amazon Elastic Compute Cloud",
-        "amount": 7.95
+        "amount": 28.81
       },
       {
         "name": "Amazon Virtual Private Cloud",
-        "amount": 2.32
+        "amount": 7.46
+      },
+      {
+        "name": "Claude Opus 4.6 (Amazon Bedrock Edition)",
+        "amount": 6.63
+      },
+      {
+        "name": "Elastic Load Balancing",
+        "amount": 3.04
+      },
+      {
+        "name": "Amazon Elastic Container Service",
+        "amount": 2.27
+      },
+      {
+        "name": "AWS WAF",
+        "amount": 1.62
+      },
+      {
+        "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
+        "amount": 1.57
       },
       {
         "name": "Amazon Route 53",
         "amount": 1.5
-      },
-      {
-        "name": "Elastic Load Balancing",
-        "amount": 0.95
-      },
-      {
-        "name": "Amazon Elastic Container Service",
-        "amount": 0.71
-      },
-      {
-        "name": "AWS WAF",
-        "amount": 0.51
-      },
-      {
-        "name": "Amazon Relational Database Service",
-        "amount": 0.33
-      },
-      {
-        "name": "Amazon Simple Storage Service",
-        "amount": 0.3
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-19",
-        "amount": 0.0
-      },
       {
         "date": "2026-11-20",
         "amount": 0.0
@@ -96,27 +92,27 @@
       },
       {
         "date": "2026-12-01",
-        "amount": 15.29
+        "amount": 35.9
       },
       {
         "date": "2026-12-02",
+        "amount": 22.3
+      },
+      {
+        "date": "2026-12-03",
         "amount": 0.0
       }
     ]
   },
   "gcp": {
-    "total": 0.0,
+    "total": 0.01,
     "services": [
       {
         "name": "Cloud DNS",
-        "amount": 0.0
+        "amount": 0.01
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-19",
-        "amount": 0.01
-      },
       {
         "date": "2026-11-20",
         "amount": 0.01
@@ -163,6 +159,10 @@
       },
       {
         "date": "2026-12-01",
+        "amount": 0.01
+      },
+      {
+        "date": "2026-12-02",
         "amount": 0.0
       }
     ]
@@ -173,10 +173,6 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-11-19",
-        "amount": 0.0
-      },
-      {
         "date": "2026-11-20",
         "amount": 0.0
       },
@@ -226,6 +222,10 @@
       },
       {
         "date": "2026-12-02",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-03",
         "amount": 0.0
       }
     ]
@@ -236,10 +236,6 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-11-19",
-        "amount": 0.0
-      },
-      {
         "date": "2026-11-20",
         "amount": 0.0
       },
@@ -289,6 +285,10 @@
       },
       {
         "date": "2026-12-02",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-03",
         "amount": 0.0
       }
     ]
