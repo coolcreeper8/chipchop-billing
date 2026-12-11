@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:05:12.031235Z",
+  "generated_at": "2026-12-11T08:54:06.311472Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -7,49 +7,45 @@
     "anthropic": 1000.0,
     "openai": 1000.0,
     "azure": 1000.0,
-    "total": 6000.0
+    "total": 7000.0
   },
   "aws": {
-    "total": 671.82,
+    "total": 825.22,
     "services": [
       {
         "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
-        "amount": 317.99
+        "amount": 399.61
       },
       {
         "name": "Amazon Elastic Compute Cloud",
-        "amount": 145.99
+        "amount": 156.89
       },
       {
         "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
-        "amount": 78.41
+        "amount": 94.88
       },
       {
         "name": "Amazon Virtual Private Cloud",
-        "amount": 36.21
+        "amount": 41.29
       },
       {
         "name": "Claude Opus 4.6 (Amazon Bedrock Edition)",
-        "amount": 35.49
+        "amount": 38.69
       },
       {
         "name": "Elastic Load Balancing",
-        "amount": 14.78
+        "amount": 17.29
       },
       {
         "name": "Amazon Elastic Container Service",
-        "amount": 11.06
+        "amount": 12.94
       },
       {
-        "name": "AWS WAF",
-        "amount": 5.6
+        "name": "Claude Haiku 4.5 (Amazon Bedrock Edition)",
+        "amount": 6.91
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-27",
-        "amount": 0.0
-      },
       {
         "date": "2026-11-28",
         "amount": 0.0
@@ -64,7 +60,7 @@
       },
       {
         "date": "2026-12-01",
-        "amount": 35.66
+        "amount": 46.95
       },
       {
         "date": "2026-12-02",
@@ -96,27 +92,27 @@
       },
       {
         "date": "2026-12-09",
-        "amount": 44.24
+        "amount": 44.65
       },
       {
         "date": "2026-12-10",
-        "amount": 30.68
+        "amount": 147.01
+      },
+      {
+        "date": "2026-12-11",
+        "amount": 0.0
       }
     ]
   },
   "gcp": {
-    "total": 0.06,
+    "total": 0.07,
     "services": [
       {
         "name": "Cloud DNS",
-        "amount": 0.06
+        "amount": 0.07
       }
     ],
     "daily": [
-      {
-        "date": "2026-11-27",
-        "amount": 0.01
-      },
       {
         "date": "2026-11-28",
         "amount": 0.01
@@ -167,6 +163,10 @@
       },
       {
         "date": "2026-12-10",
+        "amount": 0.01
+      },
+      {
+        "date": "2026-12-11",
         "amount": 0.0
       }
     ]
@@ -177,9 +177,68 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "amount": 0.0
       },
+      {
+        "date": "2026-11-29",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-11-30",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-01",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-02",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-03",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-04",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-05",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-06",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-07",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-08",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-09",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-10",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-11",
+        "amount": 0.0
+      }
+    ]
+  },
+  "openai": {
+    "total": 0,
+    "services": [],
+    "users": [],
+    "daily": [
       {
         "date": "2026-11-28",
         "amount": 0.0
@@ -231,9 +290,12 @@
       {
         "date": "2026-12-10",
         "amount": 0.0
+      },
+      {
+        "date": "2026-12-11",
+        "amount": 0.0
       }
     ]
   },
-  "openai": null,
   "azure": null
 }
