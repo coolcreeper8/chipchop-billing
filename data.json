@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:24:20.954266Z",
+  "generated_at": "2026-12-17T21:47:39.496062Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -10,7 +10,7 @@
     "total": 7000.0
   },
   "aws": {
-    "total": 1200.01,
+    "total": 1256.17,
     "services": [
       {
         "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
@@ -18,31 +18,31 @@
       },
       {
         "name": "Amazon Elastic Compute Cloud",
-        "amount": 261.22
+        "amount": 271.67
       },
       {
         "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
-        "amount": 190.81
-      },
-      {
-        "name": "Amazon Virtual Private Cloud",
-        "amount": 68.63
+        "amount": 193.04
       },
       {
         "name": "Claude Opus 4.6 (Amazon Bedrock Edition)",
-        "amount": 66.53
+        "amount": 100.63
+      },
+      {
+        "name": "Amazon Virtual Private Cloud",
+        "amount": 71.15
       },
       {
         "name": "Elastic Load Balancing",
-        "amount": 28.03
+        "amount": 29.06
       },
       {
         "name": "Amazon Elastic Container Service",
-        "amount": 20.98
+        "amount": 21.75
       },
       {
         "name": "AWS WAF",
-        "amount": 10.61
+        "amount": 11.0
       }
     ],
     "daily": [
@@ -96,20 +96,20 @@
       },
       {
         "date": "2026-12-16",
-        "amount": 55.73
+        "amount": 60.8
       },
       {
         "date": "2026-12-17",
-        "amount": 0.0
+        "amount": 46.46
       }
     ]
   },
   "gcp": {
-    "total": 0.1,
+    "total": 0.11,
     "services": [
       {
         "name": "Cloud DNS",
-        "amount": 0.1
+        "amount": 0.11
       }
     ],
     "daily": [
