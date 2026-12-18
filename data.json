@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:47:39.496062Z",
+  "generated_at": "2026-12-18T03:59:44.407329Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -18,7 +18,7 @@
       },
       {
         "name": "Amazon Elastic Compute Cloud",
-        "amount": 271.67
+        "amount": 277.44
       },
       {
         "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
@@ -30,26 +30,22 @@
       },
       {
         "name": "Amazon Virtual Private Cloud",
-        "amount": 71.15
+        "amount": 72.59
       },
       {
         "name": "Elastic Load Balancing",
-        "amount": 29.06
+        "amount": 29.65
       },
       {
         "name": "Amazon Elastic Container Service",
-        "amount": 21.75
+        "amount": 22.19
       },
       {
         "name": "AWS WAF",
-        "amount": 11.0
+        "amount": 11.22
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-04",
-        "amount": 101.27
-      },
       {
         "date": "2026-12-05",
         "amount": 28.43
@@ -100,7 +96,11 @@
       },
       {
         "date": "2026-12-17",
-        "amount": 46.46
+        "amount": 54.85
+      },
+      {
+        "date": "2026-12-18",
+        "amount": 0.0
       }
     ]
   },
@@ -114,10 +114,6 @@
     ],
     "daily": [
       {
-        "date": "2026-12-04",
-        "amount": 0.01
-      },
-      {
         "date": "2026-12-05",
         "amount": 0.01
       },
@@ -167,7 +163,7 @@
       },
       {
         "date": "2026-12-17",
-        "amount": 0.0
+        "amount": 0.01
       }
     ]
   },
@@ -177,10 +173,6 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-12-04",
-        "amount": 0.0
-      },
-      {
         "date": "2026-12-05",
         "amount": 0.0
       },
@@ -230,6 +222,10 @@
       },
       {
         "date": "2026-12-17",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-18",
         "amount": 0.0
       }
     ]
@@ -240,10 +236,6 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-12-04",
-        "amount": 0.0
-      },
-      {
         "date": "2026-12-05",
         "amount": 0.0
       },
@@ -293,6 +285,10 @@
       },
       {
         "date": "2026-12-17",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-18",
         "amount": 0.0
       }
     ]
