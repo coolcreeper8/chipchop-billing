@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:39:57.459303Z",
+  "generated_at": "2026-12-20T16:51:23.953400Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -10,7 +10,7 @@
     "total": 7000.0
   },
   "aws": {
-    "total": 1349.05,
+    "total": 1357.58,
     "services": [
       {
         "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
@@ -105,11 +105,11 @@
     ]
   },
   "gcp": {
-    "total": 0.12,
+    "total": 0.13,
     "services": [
       {
         "name": "Cloud DNS",
-        "amount": 0.12
+        "amount": 0.13
       }
     ],
     "daily": [
