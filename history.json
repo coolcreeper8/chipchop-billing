@@ -866,7 +866,7 @@
     {
       "month": "2026-12",
       "aws": {
-        "total": 1557.8,
+        "total": 1598.15,
         "services": [
           {
             "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
@@ -874,11 +874,11 @@
           },
           {
             "name": "Amazon Elastic Compute Cloud",
-            "amount": 377.56
+            "amount": 389.08
           },
           {
             "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
-            "amount": 283.82
+            "amount": 305.6
           },
           {
             "name": "Claude Opus 4.6 (Amazon Bedrock Edition)",
@@ -886,7 +886,7 @@
           },
           {
             "name": "Amazon Virtual Private Cloud",
-            "amount": 97.06
+            "amount": 99.93
           },
           {
             "name": "Claude Opus 4.1 (Amazon Bedrock Edition)",
@@ -894,11 +894,11 @@
           },
           {
             "name": "Elastic Load Balancing",
-            "amount": 39.65
+            "amount": 40.83
           },
           {
             "name": "Amazon Elastic Container Service",
-            "amount": 29.67
+            "amount": 30.56
           }
         ]
       },
