@@ -874,7 +874,7 @@
           },
           {
             "name": "Amazon Elastic Compute Cloud",
-            "amount": 406.69
+            "amount": 415.02
           },
           {
             "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
@@ -886,7 +886,7 @@
           },
           {
             "name": "Amazon Virtual Private Cloud",
-            "amount": 104.25
+            "amount": 106.24
           },
           {
             "name": "Claude Opus 4.1 (Amazon Bedrock Edition)",
@@ -894,11 +894,11 @@
           },
           {
             "name": "Elastic Load Balancing",
-            "amount": 42.6
+            "amount": 43.41
           },
           {
             "name": "Amazon Elastic Container Service",
-            "amount": 31.87
+            "amount": 32.48
           }
         ]
       },
