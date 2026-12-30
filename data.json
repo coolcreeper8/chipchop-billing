@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:06:26.486045Z",
+  "generated_at": "2026-12-30T05:00:31.271801Z",
   "month": "2026-12",
   "budget": {
     "aws": 3000.0,
@@ -10,7 +10,7 @@
     "total": 7000.0
   },
   "aws": {
-    "total": 1831.74,
+    "total": 1840.91,
     "services": [
       {
         "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
@@ -18,7 +18,7 @@
       },
       {
         "name": "Amazon Elastic Compute Cloud",
-        "amount": 485.76
+        "amount": 491.48
       },
       {
         "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
@@ -26,7 +26,7 @@
       },
       {
         "name": "Amazon Virtual Private Cloud",
-        "amount": 123.5
+        "amount": 124.94
       },
       {
         "name": "Claude Opus 4.6 (Amazon Bedrock Edition)",
@@ -34,7 +34,7 @@
       },
       {
         "name": "Elastic Load Balancing",
-        "amount": 50.47
+        "amount": 51.07
       },
       {
         "name": "Claude Opus 4.1 (Amazon Bedrock Edition)",
@@ -42,14 +42,10 @@
       },
       {
         "name": "Amazon Elastic Container Service",
-        "amount": 37.77
+        "amount": 38.21
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-16",
-        "amount": 60.8
-      },
       {
         "date": "2026-12-17",
         "amount": 62.08
@@ -100,23 +96,23 @@
       },
       {
         "date": "2026-12-29",
-        "amount": 34.12
+        "amount": 42.53
+      },
+      {
+        "date": "2026-12-30",
+        "amount": 0.0
       }
     ]
   },
   "gcp": {
-    "total": 0.18,
+    "total": 0.19,
     "services": [
       {
         "name": "Cloud DNS",
-        "amount": 0.18
+        "amount": 0.19
       }
     ],
     "daily": [
-      {
-        "date": "2026-12-16",
-        "amount": 0.01
-      },
       {
         "date": "2026-12-17",
         "amount": 0.01
@@ -167,7 +163,7 @@
       },
       {
         "date": "2026-12-29",
-        "amount": 0.0
+        "amount": 0.01
       }
     ]
   },
@@ -177,10 +173,6 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-12-16",
-        "amount": 0.0
-      },
-      {
         "date": "2026-12-17",
         "amount": 0.0
       },
@@ -230,6 +222,10 @@
       },
       {
         "date": "2026-12-29",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-30",
         "amount": 0.0
       }
     ]
@@ -240,10 +236,6 @@
     "users": [],
     "daily": [
       {
-        "date": "2026-12-16",
-        "amount": 0.0
-      },
-      {
         "date": "2026-12-17",
         "amount": 0.0
       },
@@ -293,6 +285,10 @@
       },
       {
         "date": "2026-12-29",
+        "amount": 0.0
+      },
+      {
+        "date": "2026-12-30",
         "amount": 0.0
       }
     ]
