@@ -1,78 +1,41 @@
 {
-  "generated_at": "2026-12-31T23:10:14.996952Z",
-  "month": "2026-12",
+  "generated_at": "2027-01-01T05:28:21.723553Z",
+  "month": "2027-01",
   "budget": {
     "aws": 3000.0,
     "gcp": 2000.0,
     "anthropic": 1000.0,
     "openai": 1000.0,
     "azure": 1000.0,
-    "total": 7000.0
+    "total": 6000.0
   },
   "aws": {
     "total": 1912.35,
-    "services": [
-      {
-        "name": "Amazon Elastic Compute Cloud",
-        "amount": 521.04
-      },
-      {
-        "name": "Claude Sonnet 4.6 (Amazon Bedrock Edition)",
-        "amount": 497.55
-      },
-      {
-        "name": "Claude Sonnet 4.5 (Amazon Bedrock Edition)",
-        "amount": 405.95
-      },
-      {
-        "name": "Amazon Virtual Private Cloud",
-        "amount": 132.15
-      },
-      {
-        "name": "Claude Opus 4.6 (Amazon Bedrock Edition)",
-        "amount": 106.91
-      },
-      {
-        "name": "Elastic Load Balancing",
-        "amount": 54.01
-      },
-      {
-        "name": "Claude Opus 4.1 (Amazon Bedrock Edition)",
-        "amount": 46.99
-      },
-      {
-        "name": "Amazon Elastic Container Service",
-        "amount": 40.41
-      }
-    ],
+    "services": [],
     "daily": [
       {
-        "date": "2026-12-18",
-        "amount": 48.87
-      },
-      {
         "date": "2026-12-19",
-        "amount": 25.84
+        "amount": 18.01
       },
       {
         "date": "2026-12-20",
-        "amount": 25.85
+        "amount": 18.02
       },
       {
         "date": "2026-12-21",
-        "amount": 25.85
+        "amount": 18.01
       },
       {
         "date": "2026-12-22",
-        "amount": 101.31
+        "amount": 93.21
       },
       {
         "date": "2026-12-23",
-        "amount": 49.04
+        "amount": 41.17
       },
       {
         "date": "2026-12-24",
-        "amount": 63.79
+        "amount": 60.68
       },
       {
         "date": "2026-12-25",
@@ -80,7 +43,7 @@
       },
       {
         "date": "2026-12-26",
-        "amount": 28.15
+        "amount": 28.16
       },
       {
         "date": "2026-12-27",
@@ -88,11 +51,11 @@
       },
       {
         "date": "2026-12-28",
-        "amount": 56.81
+        "amount": 55.1
       },
       {
         "date": "2026-12-29",
-        "amount": 47.3
+        "amount": 47.12
       },
       {
         "date": "2026-12-30",
@@ -100,150 +63,79 @@
       },
       {
         "date": "2026-12-31",
-        "amount": 33.58
+        "amount": 62.38
+      },
+      {
+        "date": "2027-01-01",
+        "amount": 0.0
       }
     ]
   },
   "gcp": {
-    "total": 0.2,
-    "services": [
-      {
-        "name": "Cloud DNS",
-        "amount": 0.2
-      }
-    ],
-    "daily": [
-      {
-        "date": "2026-12-18",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-19",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-20",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-21",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-22",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-23",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-24",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-25",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-26",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-27",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-28",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-29",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-30",
-        "amount": 0.01
-      },
-      {
-        "date": "2026-12-31",
-        "amount": 0.0
-      }
-    ]
-  },
-  "anthropic": {
-    "total": 0,
+    "total": 0.0,
     "services": [],
-    "users": [],
     "daily": [
       {
-        "date": "2026-12-18",
-        "amount": 0.0
-      },
-      {
         "date": "2026-12-19",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-20",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-21",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-22",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-23",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-24",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-25",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-26",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-27",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-28",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-29",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-30",
-        "amount": 0.0
+        "amount": 0.01
       },
       {
         "date": "2026-12-31",
-        "amount": 0.0
+        "amount": 0.01
       }
     ]
   },
+  "anthropic": null,
   "openai": {
     "total": 0,
     "services": [],
     "users": [],
     "daily": [
       {
-        "date": "2026-12-18",
-        "amount": 0.0
-      },
-      {
         "date": "2026-12-19",
         "amount": 0.0
       },
@@ -293,6 +185,10 @@
       },
       {
         "date": "2026-12-31",
+        "amount": 0.0
+      },
+      {
+        "date": "2027-01-01",
         "amount": 0.0
       }
     ]

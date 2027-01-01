@@ -919,6 +919,21 @@
         "total": 0,
         "services": []
       }
+    },
+    {
+      "month": "2027-01",
+      "aws": {
+        "total": 1912.35,
+        "services": []
+      },
+      "gcp": {
+        "total": 0.0,
+        "services": []
+      },
+      "openai": {
+        "total": 0,
+        "services": []
+      }
     }
   ]
 }
